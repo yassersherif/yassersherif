@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Yasser Sherif
 
-### 💻 Odoo Developer & Implementer | Technical Support Specialist
+### 💻 Odoo Developer | Technical Support Specialist
 
 I’m an **Odoo Developer and ERP Implementation Specialist** with 3+ years of experience in supporting, customizing, and improving business applications. I enjoy transforming business requirements into practical ERP solutions that improve workflows, reporting, and operational efficiency.
 
